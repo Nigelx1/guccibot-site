@@ -1730,10 +1730,8 @@
   /* Digits in names. Syne's default figures are old-style: a 0 is the same
      as a small o and a 1 is short, so "dihmaster500" read "dihmaster5oo" and
      "C0nscious" read "Conscious". Lining figures stand as tall as capitals,
-     and C0nscious's zero, which would still pass for a capital O, is in
-     Space Mono, whose 0 has a dot in it. */
+     which is enough for both (Nigel, 2026-11-29: Bogdaner09's 0 reads fine). */
   .credit-name { font-variant-numeric: lining-nums; }
-  .credit-name .zero { font-family: 'Space Mono', monospace; }
 
   /* ── FOOTER ── */
   footer {
