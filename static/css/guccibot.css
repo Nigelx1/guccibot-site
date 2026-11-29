@@ -1695,6 +1695,46 @@
     font-style: italic;
   }
 
+  /* The credits come in groups (Nigel, 2.0.2): each group's heading takes a
+     row of the grid to itself, so its cards start a row of their own. */
+  .credit-group {
+    grid-column: 1 / -1;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-top: 1.25rem;
+    font-family: 'Space Mono', monospace;
+    font-size: 0.6875rem;
+    font-weight: 400;
+    letter-spacing: 5px;
+    text-transform: uppercase;
+    color: var(--gold);
+  }
+
+  .credit-group::after {
+    content: '';
+    flex: 1;
+    height: 1px;
+    background: rgba(212,175,55,0.25);
+  }
+
+  /* The theme people aren't one of the groups: a line of the same gold
+     starts their row instead of a heading. */
+  .credit-break {
+    grid-column: 1 / -1;
+    height: 1px;
+    margin-top: 1.25rem;
+    background: rgba(212,175,55,0.25);
+  }
+
+  /* Digits in names. Syne's default figures are old-style: a 0 is the same
+     as a small o and a 1 is short, so "dihmaster500" read "dihmaster5oo" and
+     "C0nscious" read "Conscious". Lining figures stand as tall as capitals,
+     and C0nscious's zero, which would still pass for a capital O, is in
+     Space Mono, whose 0 has a dot in it. */
+  .credit-name { font-variant-numeric: lining-nums; }
+  .credit-name .zero { font-family: 'Space Mono', monospace; }
+
   /* ── FOOTER ── */
   footer {
     padding: 3rem 2rem;
