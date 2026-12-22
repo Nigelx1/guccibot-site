@@ -1813,6 +1813,10 @@
             box-decoration-break: clone;
   }
 
+  /* Tabbing backwards brings a link to the window's top edge, where the top bar
+     would cover it. */
+  .ref-hero a, .ref-body a, .ref-body button { scroll-margin-top: 76px; }
+
   /* The short version: the homepage's four-card grid, right under the title. */
   .ref-section .feature-grid { margin-top: 0; }
   .ref-section .feature-card { padding: 1.75rem 2rem; }
