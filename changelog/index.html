@@ -120,6 +120,28 @@
   <div class="changelog-list reveal">
 
     <div class="changelog-entry">
+      <div class="changelog-version">2.1.0</div>
+      <div class="changelog-body">
+        <strong style="color:var(--gold)">The Joint setup sweep in four more gamemodes.</strong> With Calculate&rsquo;s new switch <strong>Across releases</strong> (off by default), it works in cube, ball, UFO and spider too. It tests back-to-back clicks together, so a click whose timing depends on the one before it shows its real range, like &ldquo;Can be from 5 to 11&rdquo;.
+        <br><br>
+        <strong>Import what someone shared.</strong> A theme: <strong>Import from file</strong> and <strong>Paste</strong> open it in the theme editor, so you see it on the menu before you save it, and <strong>Copy</strong> puts one of your own on the clipboard. A click pack: <strong>Import a .zip</strong> finds the pack inside, whatever the folders are called, and never replaces a pack you have. Neither has been tried on a phone yet.
+        <br><br>
+        <strong>Merge can keep B&rsquo;s frame numbers.</strong> Pick a frame, and the first macro plays up to it and the second from it on, every click on the frame it already has. Two attempts at one level join without trimming either.
+        <br><br>
+        <strong>Calculate never changes your macro.</strong> Where a macro was already broken, the Joint setup sweep could move a click to the nearest frame that survives and leave it there without saying so. In 2.0.2 that could happen in platformer levels. Now Calculate only measures. When your macro dies during a run, it says which clicks can be wrong and what to try, and in a macro recorded with CBF, a test always moves presses that share a tick together.
+        <br><br>
+        <strong>Fixes.</strong> Renders no longer lose the level&rsquo;s background for a moment, with a white block in the top right quarter. Another mod&rsquo;s sound can&rsquo;t close the game during a render anymore: GucciBot records the game&rsquo;s own sound only. Clicking before a level starts no longer crashes the game with Click Between Frames installed, Lock delta on and the bot off. Opening the JMF Trainer page no longer moves the page list, so your next click lands where you aimed it. The menu&rsquo;s drawing library doesn&rsquo;t show its &ldquo;Programmer error&rdquo; box to players anymore.
+        <br><br>
+        <strong>Safer.</strong> Web pages can&rsquo;t talk to <strong>Assistant Access</strong>: it answers only programs on your own PC. A render preset from someone else can&rsquo;t make your PC contact another computer: a network folder, a web address and FFmpeg options that name files are left out when it loads, and the message says so. A render is always written as a file.
+        <br><br>
+        <strong>What it does and what it&rsquo;s made of, in writing.</strong> Two new pages say <a href="/on-your-pc/">what GucciBot does on your PC</a> and <a href="/built-on/">what it&rsquo;s built on</a>. The package carries the license texts, and every file GitHub builds has a signed record of the public code it was built from, so <a href="/on-your-pc/#check">anyone can check</a> that a download is ours.
+        <!-- Later 2.1 items go here, above the last line. -->
+        <br><br>
+        The full list is on <a href="https://github.com/Nigelx1/GucciBot/releases/tag/v2.1.0">the release page</a>.
+      </div>
+    </div>
+
+    <div class="changelog-entry">
       <div class="changelog-version">2.0.2 <span class="current-tag">Current</span></div>
       <div class="changelog-body">
         <strong style="color:var(--gold)">A small patch.</strong> Three Calculate changes: you can share every Calculate setting, bands included (the new <strong>Import and export</strong> card copies them as text or saves them to a file, and pastes or imports them back), <strong>Set every window</strong> takes decimals and leaves out the releases Calculate doesn&rsquo;t count (like cube releases), and changing a band while <strong>Default Look</strong> is on offers to turn it off. On iPhone, a checkpoint GD places itself is saved at the end of the tick GD placed it in, replacing 2.0.1&rsquo;s stopgap (GD&rsquo;s delayed auto checkpoints in the ship, UFO, wave and swing come in 2.1). Settings, band packs, themes, presets and Share my windows files from other players are checked before GucciBot reads them, which closes most of the ways one made to break it could close or freeze the game (the rest come in 2.1), and a band&rsquo;s sound or picture opens only when it&rsquo;s the right kind of file. A rare case where the menu&rsquo;s text drew as solid boxes should be gone, and <strong>Frame pacing</strong>&rsquo;s hint says to keep GD&rsquo;s FPS at your monitor&rsquo;s refresh rate. The <strong>Showcase</strong> render preset is lossless RGB now (libx264rgb, rgb24 at qp 0), so every pixel in the video is exactly what the game drew; press it once more if you set it up before. 8K renders in lossless RGB no longer crash on the first frame. The credits are in groups (Code, Betatesting Team, Promo Help and Source code used), and the whole beta team is on them now. The full list is on <a href="https://github.com/Nigelx1/GucciBot/releases/tag/v2.0.2">the release page</a>.
