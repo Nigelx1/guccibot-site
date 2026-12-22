@@ -200,7 +200,7 @@
         <li><span><span class="engine-highlight">Disable bot</span> — one switch takes GucciBot out of the game completely, no restart: every hook and patch comes out until you flip it back.</span></li>
         <li><span><span class="engine-highlight">RNG lock</span> — freezes the random seed so randomized elements (and, on Windows, shake effects) behave identically between attempts. Deterministic. Consistent. Locked.</span></li>
         <li><span><span class="engine-highlight">Render tab</span> — FFmpeg video. Type any encoder into Codec (blank picks one for your graphics card: h264_nvenc, h264_amf, h264_qsv or libx264, and falls back to libx264 if that one won&rsquo;t open) and into Audio codec (aac by default). A pixel format picker, an Extra FFmpeg options field, width, height, FPS, bitrate, file type, output folder and file name, render presets and anticroom&rsquo;s intro card, every line of it editable. Optional separate audio tracks put the full mix, the music, the sound effects and the frame-window cues on four tracks of their own. All saved. All yours. On Windows, and on a Mac since 2.0 (Apple&rsquo;s VideoToolbox by default there; not tried on a Mac yet). Not on phones yet.</span></li>
-        <li><span><span class="engine-highlight">Click sounds</span> — a click on every jump press and a release sound when you let go, from the built-in Clickbot pack or your own. It clicks for a playing macro&rsquo;s inputs too, and in renders if you want. Soft clicks for quick re-presses, background noise, and a separate pack for player 2 in two-player levels.</span></li>
+        <li><span><span class="engine-highlight">Click sounds</span> — a click on every jump press and a release sound when you let go, from the built-in Clickbot pack or your own. Import a pack as the .zip it came in, and GucciBot finds the sounds inside. It clicks for a playing macro&rsquo;s inputs too, and in renders if you want. Soft clicks for quick re-presses, background noise, and a separate pack for player 2 in two-player levels.</span></li>
         <li><span><span class="engine-highlight">Audio pitch follows speed</span> — one switch (Hacks &gt; Engine), on by default: the music and sounds play faster or slower with the game speed, and at their normal pitch when it&rsquo;s off. 2x speed, 2x pitch. Sounds natural. Doesn&rsquo;t sound like a chipmunk. Actually sounds natural.</span></li>
         <li><span><span class="engine-highlight">Frame extrapolation</span> — visual position extrapolates between physics ticks. At 240 TPS the visuals update smoothly, not in discrete jumps. The game looks right. The physics are right. Everything is right.</span></li>
         <li><span><span class="engine-highlight">HUD label system</span> — customizable on-screen labels showing TPS, current frame, player position, velocity, rotation, and CPS and Max CPS (jump presses in the last second, yours or the macro&rsquo;s while it plays, and the most in any one second this attempt). Configurable scale, opacity, anchor position. Information where you want it.</span></li>
@@ -247,7 +247,7 @@
       <div class="feature-card" data-num="01">
         <div class="feature-icon">&#x25CE;</div>
         <div class="feature-name">Calculate</div>
-        <div class="feature-desc">Every click in the macro gets tested against the live physics engine, earlier and later, until the run stops surviving. What comes back is a real number of frames per input &mdash; that click works in a window this wide, and no wider. Results save next to the macro, so you calculate once and the numbers are there forever.</div>
+        <div class="feature-desc">Every click in the macro gets tested against the live physics engine, earlier and later, until the run stops surviving. What comes back is a real number of frames per input &mdash; that click works in a window this wide, and no wider. Results save next to the macro, so you calculate once and the numbers are there forever. The Joint setup sweep tests back-to-back clicks together, so a click that depends on the one before it shows its whole range, like &ldquo;Can be from 5 to 11&rdquo;. It works in platformer, and with Across releases on, in cube, ball, UFO and spider too.</div>
         <div class="feature-badge">Real engine. Not a model.</div>
       </div>
       <div class="feature-card" data-num="02">
@@ -573,7 +573,7 @@
       </div>
     </div>
     <p style="max-width:600px; font-size:0.8rem; color:#888; line-height:1.9; margin-top:2rem;">
-      Twenty-four not drippy enough? Build your own on the Themes page &mdash; full color palette, your own extension, your own quotes, BrrrBot&rsquo;s live snow falling behind the menu if you want it, your own Big Brrr track if you want one. Saved and switchable right alongside all of these.
+      Twenty-four not drippy enough? Build your own on the Themes page &mdash; full color palette, your own extension, your own quotes, BrrrBot&rsquo;s live snow falling behind the menu if you want it, your own Big Brrr track if you want one. Saved and switchable right alongside all of these. You can share them, too: Copy puts one of yours on the clipboard as text, and Import from file or Paste opens one from someone else in the editor, so you see it before you save it.
     </p>
   </div>
 </section>
