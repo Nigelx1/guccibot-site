@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<script>document.documentElement.classList.add('js');addEventListener('load',function(){if(!window.GucciBotReady)document.documentElement.classList.remove('js')})</script>
+<title>What GucciBot Does On Your PC</title>
+<meta name="description" content="Everything GucciBot connects to, writes and reads outside the game, as of version 2.1. One web request of its own, and nothing about you is sent anywhere.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://guccibot.net/on-your-pc/">
+<link rel="canonical" href="https://guccibot.net/on-your-pc/">
+<meta property="og:title" content="What GucciBot Does On Your PC">
+<meta property="og:description" content="Everything GucciBot connects to, writes and reads outside the game, as of version 2.1. One web request of its own, and nothing about you is sent anywhere.">
+<meta property="og:image" content="https://guccibot.net/static/images/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="The GucciBot logo, an ice cream cone with a diamond scoop and a ruby cube on top in a gold frame, next to the name GucciBot">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="What GucciBot Does On Your PC">
+<meta name="twitter:description" content="Everything GucciBot connects to, writes and reads outside the game, as of version 2.1. One web request of its own, and nothing about you is sent anywhere.">
+<meta name="twitter:image" content="https://guccibot.net/static/images/og-image.png">
+<meta name="twitter:image:alt" content="The GucciBot logo, an ice cream cone with a diamond scoop and a ruby cube on top in a gold frame, next to the name GucciBot">
+<link rel="icon" href="/favicon.ico?v=20261102" sizes="any">
+<link rel="icon" href="/favicon-32.png?v=20261102" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png?v=20261102">
+<link rel="manifest" href="/site.webmanifest">
+<meta name="theme-color" content="#111110">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Space+Mono:ital,wght@0,400;0,700;1,400&family=Syne:wght@400;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/static/css/guccibot.css?v=20261222a">
+</head>
+<body>
+
+<!-- NAVIGATION (the same on every page; only the hrefs differ) -->
+<nav aria-label="Main">
+  <a class="nav-logo" href="/"><img class="nav-mark" src="/static/images/logo-96.png" alt="" width="30" height="30">GucciBot</a>
+  <ul class="nav-links" id="nav-links">
+    <li><a href="/#features">Format</a></li>
+    <li><a href="/#engine">Engine</a></li>
+    <li><a href="/#windows">Frame Windows</a></li>
+    <li><a href="/#pathfinder">Pathfinder</a></li>
+    <li><a href="/#themes">Themes</a></li>
+    <li><a href="/#trainer">Trainer</a></li>
+    <li class="nav-page"><a href="/changelog/">Changelog</a></li>
+    <li class="nav-page"><a href="/converter/">Converter</a></li>
+    <li class="nav-page"><a href="/contact/">Contact</a></li>
+  </ul>
+  <a class="nav-cta" href="/#download">Download</a>
+  <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-links"><span class="nav-toggle-icon" aria-hidden="true"></span><span class="nav-toggle-label">Menu</span></button>
+  <button class="nav-scrim" type="button" tabindex="-1" aria-hidden="true"></button>
+</nav>
+
+<!-- The facts on this page are docs/ON_YOUR_PC.md's, from the GucciBot repo, which
+     was checked against the source code. Change one and change the other. -->
+<main>
+
+<div class="ref-hero reveal">
+  <div class="section-label">On your PC &nbsp;&middot;&nbsp; Version 2.1</div>
+  <h1 class="section-title">What GucciBot Does On Your PC.</h1>
+  <p class="ref-lede">
+    Everything GucciBot connects to, writes and reads outside the game, as of version 2.1. This page was written from the source code and then checked against it a second time. The code is public, so you can check it too. Found something that isn&rsquo;t listed here? <a href="https://github.com/Nigelx1/GucciBot/issues">Open an issue</a>.
+  </p>
+</div>
+
+<div class="ref-body">
+
+  <section class="ref-section reveal" id="short">
+    <h2 class="ref-title">The short version</h2>
+    <div class="feature-grid">
+      <div class="feature-card">
+        <h3 class="feature-name">Nothing about you is sent anywhere.</h3>
+        <p class="feature-desc">No telemetry, no ads, no account, no license check, no crash upload.</p>
+      </div>
+      <div class="feature-card">
+        <h3 class="feature-name">One web request of its own.</h3>
+        <p class="feature-desc">The update check, once per launch. You can turn it off.</p>
+      </div>
+      <div class="feature-card">
+        <h3 class="feature-name">It writes only to its own folders.</h3>
+        <p class="feature-desc">Plus the place you pick for renders.</p>
+      </div>
+      <div class="feature-card">
+        <h3 class="feature-name">It has no hooks outside the game.</h3>
+        <p class="feature-desc">No system-wide keyboard or mouse hook, nothing that starts with Windows, no admin rights.</p>
+      </div>
+    </div>
+    <div role="navigation" aria-label="On this page">
+      <ul class="ref-jump">
+        <li><a href="#connects">Connects to</a></li>
+        <li><a href="#writes">Writes</a></li>
+        <li><a href="#reads">Reads</a></li>
+        <li><a href="#changes">Changes</a></li>
+        <li><a href="#check">Check your file</a></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="ref-section reveal" id="connects">
+    <h2 class="ref-title">What it connects to</h2>
+
+    <div class="ref-card">
+      <h3 class="ref-name">Update check</h3>
+      <p>Asks GitHub for GucciBot&rsquo;s newest releases: <code>api.github.com/<wbr>repos/<wbr>Nigelx1/<wbr>GucciBot/<wbr>releases</code></p>
+      <dl class="ref-facts">
+        <div><dt>When</dt><dd>Once per launch, at the main menu.</dd></div>
+        <div><dt>What GitHub gets</dt><dd>The name &ldquo;GucciBot&rdquo;, and your IP address, as with any website.</dd></div>
+        <div><dt>What comes of it</dt><dd>It never downloads or installs anything. If there&rsquo;s a new version, a popup offers to open its page.</dd></div>
+        <div><dt>To turn it off</dt><dd><strong>Settings &gt; Check for updates</strong></dd></div>
+      </dl>
+    </div>
+
+    <div class="ref-card">
+      <h3 class="ref-name">Level downloads</h3>
+      <p>Done by Geometry Dash itself, as if you opened the level.</p>
+      <dl class="ref-facts">
+        <div><dt>When</dt><dd>Only while a queue you started runs, for a level that isn&rsquo;t on your PC yet. A program using Assistant Access can start one, or ask for a level, too.</dd></div>
+        <div><dt>The other side gets</dt><dd>What Geometry Dash always sends.</dd></div>
+        <div><dt>To turn it off</dt><dd>Don&rsquo;t start a queue.</dd></div>
+      </dl>
+    </div>
+
+    <div class="ref-card">
+      <h3 class="ref-name">Links</h3>
+      <p>Only when you press one. Your browser opens the page.</p>
+    </div>
+
+    <p class="ref-note"><strong>Geode</strong>, the mod loader, makes connections of its own: its update check, asking its server about updates for your installed mods when you open the mod list, and a few small tests before the first web request. Those are Geode&rsquo;s, with or without GucciBot.</p>
+
+    <div class="ref-card ref-card--lit" id="assistant-access">
+      <h3 class="ref-name">Assistant Access <span class="ref-tag">Off until you turn it on</span></h3>
+      <p>Lets an AI assistant or a script on your PC read the game and drive it: press jump, play a macro, run Calculate, take a picture of the game window. The switch is in Settings.</p>
+      <ul class="ref-list">
+        <li><span>It listens on <code>127.0.0.1:8790</code>, which only programs on your own PC can reach. Other computers can&rsquo;t.</span></li>
+        <li><span>It turns away web pages, so a site open in your browser can&rsquo;t use it.</span></li>
+        <li><span><strong>It has no password.</strong> While it&rsquo;s on, any program on your PC can use it. Turn it off when you&rsquo;re done.</span></li>
+      </ul>
+      <p class="ref-lead">A connected program can also:</p>
+      <dl class="ref-facts">
+        <div><dt>Read</dt><dd>Your GucciBot settings and, on GD 2.2091, your totals in the game (stats, completed levels, achievements).</dd></div>
+        <div><dt>Change</dt><dd>A few GucciBot settings for good (the queues, for example), and three of the game&rsquo;s own options: <span class="nowrap">Flip 2-Player Controls</span>, Lock Cursor and Show Cursor In-Game.</dd></div>
+        <div><dt>Save</dt><dd>Screenshots and test files, in the save folder.</dd></div>
+        <div><dt>Open</dt><dd>A macro or an AI network from any folder, in GucciBot.</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <section class="ref-section reveal" id="writes">
+    <h2 class="ref-title">What it writes</h2>
+    <p>On Windows, <code>Local AppData</code> below is <code>%LOCALAPPDATA%\<wbr>GeometryDash</code>, and <code>the game&rsquo;s folder</code> is where Geometry Dash is installed. On other platforms Geode picks the matching folders. On iPhone and iPad, Geode&rsquo;s file picker also leaves an empty <code>temp.file</code> in the app&rsquo;s temporary folder.</p>
+
+    <div class="ref-card">
+      <h3 class="ref-name">The save folder</h3>
+      <p class="ref-path"><code>Local AppData\<wbr>geode\<wbr>mods\<wbr>nigelx1.guccibot</code></p>
+      <dl class="ref-tree">
+        <div><dt><code>replays</code></dt><dd>Your macros</dd></div>
+        <div><dt><code>replays\<wbr>sidecars</code></dt><dd>Their Calculate results and paths</dd></div>
+        <div><dt><code>replays\<wbr>exports</code></dt><dd>Macros you export</dd></div>
+        <div><dt><code>saved.json</code></dt><dd>Your settings</dd></div>
+        <div><dt><code>renders</code></dt><dd>Renders, unless you pick another folder</dd></div>
+        <div><dt><code>shares</code></dt><dd>Shared windows</dd></div>
+        <div><dt><code>customthemes</code></dt><dd>Themes</dd></div>
+        <div><dt><code>clickpacks</code></dt><dd>Click packs</dd></div>
+        <div><dt>Logs</dt><dd>GucciBot&rsquo;s own</dd></div>
+      </dl>
+    </div>
+
+    <div class="ref-card">
+      <h3 class="ref-name">Band sounds and pictures, render presets</h3>
+      <p class="ref-path"><code>the game&rsquo;s folder\<wbr>geode\<wbr>config\<wbr>nigelx1.guccibot</code></p>
+    </div>
+
+    <div class="ref-card">
+      <h3 class="ref-name">FFmpeg, the library that makes videos</h3>
+      <p class="ref-path"><code>Local AppData\<wbr>geode-persistent\<wbr>nigelx1.guccibot\<wbr>libraries</code></p>
+      <p>About 228 MB on Windows. Copied there at the first launch.</p>
+    </div>
+
+    <div class="ref-card">
+      <h3 class="ref-name">The mod itself</h3>
+      <p class="ref-path"><code>the game&rsquo;s folder\<wbr>geode\<wbr>mods</code></p>
+      <p>Its own file, the one you downloaded.</p>
+      <p class="ref-path"><code>the game&rsquo;s folder\<wbr>geode\<wbr>unzipped\<wbr>nigelx1.guccibot</code></p>
+      <p>Geode&rsquo;s unpacked copy of it, about 400 MB.</p>
+    </div>
+
+    <h3 class="ref-name ref-sub">Good to know</h3>
+    <ul class="ref-list">
+      <li><span><strong>Backups.</strong> Before a macro is saved over, the old one is kept next to it as a <code>.bak</code> file (Macro &gt; Saving). Each macro has one.</span></li>
+      <li><span><strong>Deleting a macro is final.</strong> It doesn&rsquo;t go to the Recycle Bin. The menu asks first.</span></li>
+      <li><span><strong>A render with the same typed name replaces the older video.</strong> Leave the name empty and each video gets a name of its own.</span></li>
+      <li><span><strong>Imports are copies.</strong> The file you pick is only read, never changed.</span></li>
+      <li><span><strong>A click pack&rsquo;s .zip</strong> that you drop into <code>clickpacks</code> is unpacked there when you open the Click sounds page or press Refresh.</span></li>
+      <li><span><strong>Exported macros</strong> never have your name in them. Where a format has an author field, it says GucciBot or stays empty.</span></li>
+      <li><span><strong>Render presets from other people</strong> can&rsquo;t point GucciBot at another computer or a web address, or carry FFmpeg options that name files. The rest of the preset still loads. One you save yourself holds the render folder you typed, so look at it before you share it.</span></li>
+      <li><span><strong>Uninstalling</strong> the mod can leave the save folder and the FFmpeg copy behind. You can delete both by hand. The save folder has your macros in it.</span></li>
+    </ul>
+
+    <div class="ref-note" id="logs">
+      <h3 class="ref-name">Before you post a log</h3>
+      <p>GucciBot&rsquo;s logs stay on your PC. Some lines in Geode&rsquo;s log and in <code>guccibot_videomode.log</code> hold full folder paths, and on Windows those normally include your Windows user name. Look for it before you post a log in public. The AI data files that Assistant Access can make hold full paths too.</p>
+    </div>
+  </section>
+
+  <section class="ref-section reveal" id="reads">
+    <h2 class="ref-title">What it reads</h2>
+    <ul class="ref-list">
+      <li><span><strong>Files you pick,</strong> or whose path you type: a macro, a theme, a click pack, a settings file, a font, a sound, a picture or a video. It doesn&rsquo;t look through other folders.</span></li>
+      <li><span><strong>From the game:</strong> the names and IDs of the levels saved on your PC, and your attempts, jumps and best percent in the level you&rsquo;re in.</span></li>
+      <li><span><strong>Your graphics card&rsquo;s brand,</strong> from one spot in the Windows registry, to pick a video encoder. Only when a render starts with Codec left blank. It never writes to the registry.</span></li>
+      <li><span><strong>The clipboard,</strong> when you press Paste. The menu library also reads the clipboard&rsquo;s text once when the game starts. That text isn&rsquo;t shown, saved or sent.</span></li>
+      <li><span><strong>Which window is in front,</strong> while the menu is open, so its cursor goes away when you switch to another one.</span></li>
+      <li><span><strong>Other mods&rsquo; switches,</strong> to warn you about ones that break recording (Mega Hack&rsquo;s Practice Bug Fix, for example).</span></li>
+    </ul>
+    <p class="ref-note"><strong>It never reads your Geometry Dash account name, ID or password.</strong></p>
+  </section>
+
+  <section class="ref-section reveal" id="changes">
+    <h2 class="ref-title">What it changes in the game</h2>
+    <ul class="ref-list">
+      <li><span>Like other Geode mods, it changes the running game in memory. The game&rsquo;s files on your disk stay as they are. Settings has a switch that takes GucciBot out of the game without a restart.</span></li>
+      <li><span>While it records or plays, it pauses Click Between Frames and Superb Input Precision if you have them, and puts them back after. If the game closes in between, it puts them back at the next launch, so if you remove GucciBot before that, turn them back on yourself.</span></li>
+      <li><span>With the bot off, it also holds a few clicks back from Click Between Frames until the next tick, because they could crash the game.</span></li>
+      <li><span>With <strong>auto safe mode</strong> on (it is by default), a run with the bot or a cheat on doesn&rsquo;t count: no completion, no new best, no stats, and nothing is sent. With it off, such a run counts like any other, and a small red dot shows in the corner.</span></li>
+      <li><span>With <strong>Legit only</strong> on, on GD 2.2091, it turns off the game&rsquo;s own Ignore Damage option if it&rsquo;s on. It doesn&rsquo;t turn it back on.</span></li>
+      <li><span>Calculate, the Pathfinder and renders can change the game&rsquo;s volume while they run. They put it back after.</span></li>
+      <li><span>If ToastyReplay Lite, Silicate or Antic&rsquo;s Counter is enabled too, GucciBot stands down for that launch and says so.</span></li>
+    </ul>
+  </section>
+
+  <section class="ref-section reveal" id="check">
+    <h2 class="ref-title">Check that a file is really ours</h2>
+    <p>GitHub builds every release from the public code and signs a record of it. With <a href="https://cli.github.com">GitHub&rsquo;s command line tool</a>, this tells you whether a file you downloaded is one of those builds:</p>
+    <button type="button" class="dl-copy dl-cmd" data-copy="gh attestation verify nigelx1.guccibot2208.geode --repo Nigelx1/GucciBot"><code>gh attestation verify nigelx1.guccibot2208.geode --repo Nigelx1/GucciBot</code><span class="dl-copy-hint" aria-live="polite">Copy</span></button>
+    <p>It works for files built since 2.1. The FFmpeg files inside come from <a href="https://github.com/Nigelx1/guccibot-build-files">guccibot-build-files</a>, and the build stops if their checksums don&rsquo;t match. They aren&rsquo;t signed by a publisher, so Windows shows none for them.</p>
+    <p class="ref-note">What GucciBot is built on, with every license, is on <a href="/built-on/">its own page</a>.</p>
+  </section>
+
+</div>
+</main>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-logo">GucciBot</div>
+  <div class="footer-tagline">Frame perfect &nbsp;·&nbsp; GBR6 &nbsp;·&nbsp; All four disciplines &nbsp;·&nbsp; Brrr.</div>
+  <ul class="footer-links">
+    <li><a class="footer-discord" href="https://discord.gg/m95NUPdbpJ">Discord</a></li>
+    <li><a href="https://github.com/Nigelx1/GucciBot">GitHub</a></li>
+    <li><a href="/contact/">Contact</a></li>
+    <li><a href="/on-your-pc/">On your PC</a></li>
+    <li><a href="/built-on/">Built on</a></li>
+  </ul>
+  <div class="footer-bottom">
+    <div class="footer-id">nigelx1.guccibot &nbsp;·&nbsp; GPL-3.0</div>
+    <div class="fine footer-credit">
+      Photo of Gucci Mane by <a href="https://www.flickr.com/photos/138580568@N02/36326108570/">Evan Guest</a>, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a>, via <a href="https://commons.wikimedia.org/wiki/File:Gucci_Mane_at_515_Alive_(cropped_portrait).jpg">Wikimedia Commons</a>
+    </div>
+  </div>
+</footer>
+
+<script src="/static/js/site-config.js?v=20261123b"></script>
+<script src="/static/js/guccibot.js?v=20261123j"></script>
+</body>
+</html>

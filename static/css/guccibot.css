@@ -1733,6 +1733,279 @@
      which is enough for both (Nigel, 2026-11-29: Bogdaner09's 0 reads fine). */
   .credit-name { font-variant-numeric: lining-nums; }
 
+  /* ── REFERENCE PAGES ──
+     What GucciBot does on your PC (/on-your-pc/) and what it's built on
+     (/built-on/): facts to look up, in one 900 px column, with the download
+     section's cards and colors. The tables are real tables; at 700 px and
+     under, each row stacks into a block of its own (the roles in the HTML
+     keep them tables for a screen reader), so nothing scrolls sideways. */
+  .ref-hero {
+    padding: 10rem 2rem 0;
+    text-align: center;
+  }
+  .ref-hero .section-label { justify-content: center; }
+  .ref-hero .section-title { text-wrap: balance; }
+
+  .ref-lede {
+    max-width: 640px;
+    margin: 1rem auto 0;
+    font-size: 0.8rem;
+    color: #b5b5b5;
+    line-height: 1.9;
+  }
+
+  .ref-body {
+    max-width: 964px;
+    margin: 0 auto;
+    padding: 0 2rem 6rem;
+  }
+
+  .ref-section {
+    padding: 4.5rem 0 0;
+    font-size: 0.8rem;
+    color: #b5b5b5;
+    line-height: 1.85;
+  }
+
+  /* A section's name, with the credits' gold line after it. */
+  .ref-title {
+    display: flex;
+    align-items: center;
+    gap: 1.1rem;
+    margin-bottom: 1.1rem;
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: clamp(1.7rem, 5vw, 2.1rem);
+    font-weight: 400;
+    letter-spacing: 3px;
+    line-height: 1.1;
+    color: var(--gold);
+  }
+  .ref-title::after {
+    content: '';
+    flex: 1;
+    min-width: 1.5rem;
+    height: 1px;
+    background: rgba(212,175,55,0.25);
+  }
+
+  .ref-name {
+    font-family: 'Syne', sans-serif;
+    font-size: 1.05rem;
+    font-weight: 700;
+    line-height: 1.4;
+    letter-spacing: 0.5px;
+    color: var(--white);
+  }
+
+  .ref-lede a, .ref-section a { color: var(--gold); text-underline-offset: 2px; }
+  .ref-lede a:hover, .ref-section a:hover { color: var(--gold-bright); }
+  .ref-lede strong, .ref-section strong { color: var(--white); }
+
+  .ref-lede code, .ref-section code {
+    font-family: 'Space Mono', monospace;
+    font-size: 0.95em;
+    color: var(--white);
+    background: rgba(255,255,255,0.06);
+    padding: 1px 5px;
+    overflow-wrap: anywhere;
+    -webkit-box-decoration-break: clone;
+            box-decoration-break: clone;
+  }
+
+  /* The short version: the homepage's four-card grid, right under the title. */
+  .ref-section .feature-grid { margin-top: 0; }
+  .ref-section .feature-card { padding: 1.75rem 2rem; }
+  .ref-section .feature-name { margin-bottom: 0.5rem; }
+  .ref-section .feature-desc { font-size: 0.8rem; color: #b5b5b5; }
+
+  /* Links down the page. */
+  .ref-jump {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0 1.75rem;
+    margin-top: 2rem;
+    list-style: none;
+  }
+  .ref-jump a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+    font-size: 0.75rem;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    text-decoration: none;
+    color: var(--gold);
+    border-bottom: 1px solid transparent;
+  }
+  .ref-jump a:hover { color: var(--gold-bright); }
+  .ref-jump a::after { content: '\2193'; margin-left: 0.5rem; letter-spacing: 0; }
+
+  /* One thing and its facts: a connection, a folder. */
+  .ref-card {
+    margin-top: 1rem;
+    padding: 1.5rem 1.75rem;
+    border: 1px solid rgba(212,175,55,0.2);
+    background: var(--near-black);
+  }
+  .ref-card > p { margin-top: 0.35rem; }
+  .ref-card > p + .ref-path, .ref-card > .ref-lead { margin-top: 1rem; }
+  .ref-lead { color: var(--white); }
+  .ref-card--lit { border-color: rgba(212,175,55,0.35); background: rgba(212,175,55,0.05); }
+
+  .ref-tag {
+    display: inline-block;
+    margin-left: 0.75rem;
+    padding: 2px 9px;
+    font-family: 'Space Mono', monospace;
+    font-size: 0.6875rem;
+    font-weight: 400;
+    letter-spacing: 1px;
+    line-height: 1.6;
+    color: var(--gold);
+    border: 1px solid rgba(212,175,55,0.35);
+    vertical-align: middle;
+  }
+
+  .ref-facts { margin-top: 1rem; }
+  .ref-facts > div {
+    display: grid;
+    grid-template-columns: 11rem 1fr;
+    gap: 0.25rem 1.5rem;
+    padding: 0.7rem 0;
+    border-top: 1px solid rgba(255,255,255,0.06);
+  }
+  .ref-facts > div:last-child { padding-bottom: 0; }
+  .ref-facts dt {
+    padding-top: 0.15rem;
+    font-size: 0.6875rem;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: var(--gold);
+  }
+  .ref-facts dd { min-width: 0; }
+
+  /* What's in the save folder: its folders' own names, then what they hold. */
+  .ref-tree { margin-top: 0.9rem; }
+  .ref-tree > div {
+    display: grid;
+    grid-template-columns: 11rem 1fr;
+    gap: 1.5rem;
+    padding: 0.4rem 0;
+    border-top: 1px solid rgba(255,255,255,0.06);
+  }
+  .ref-tree dd { min-width: 0; }
+
+  /* A folder's path breaks after a backslash first (<wbr> in the HTML). */
+  .ref-path { font-size: 0.8rem; font-weight: 400; line-height: 1.8; }
+  .ref-path code { color: var(--gold); background: rgba(212,175,55,0.08); }
+
+  .ref-list { margin-top: 0.9rem; list-style: none; }
+  .ref-list li {
+    display: grid;
+    grid-template-columns: 1.1rem 1fr;
+    gap: 0.75rem;
+    padding: 0.85rem 0;
+    border-top: 1px solid rgba(255,255,255,0.06);
+  }
+  .ref-list li:first-child { border-top: 0; }
+  .ref-list li::before { content: '\2192'; color: var(--gold); }
+  .ref-card .ref-list li { padding: 0.6rem 0; }
+  .ref-card .ref-list li:last-child { padding-bottom: 0; }
+
+  .ref-section .ref-name + .ref-list { margin-top: 0.4rem; }
+  .ref-sub { margin-top: 2.25rem; }
+
+  /* The contact page's gold-edged note. */
+  .ref-note {
+    margin-top: 1.5rem;
+    padding: 1.3rem 1.6rem;
+    border-left: 2px solid var(--gold);
+    background: var(--near-black);
+  }
+
+  .ref-section .dl-copy { margin-top: 1.1rem; background: var(--near-black); }
+  .ref-section .dl-copy code { background: none; padding: 0; font-size: 0.8rem; }
+  .ref-section .dl-copy + p { margin-top: 1.1rem; }
+
+  /* ── The tables of /built-on/ ── */
+  .ref-table {
+    width: 100%;
+    margin-top: 1.25rem;
+    border-collapse: collapse;
+    border: 1px solid rgba(212,175,55,0.2);
+    background: var(--near-black);
+    text-align: left;
+  }
+  .ref-table caption {
+    padding: 0 0 0.75rem;
+    text-align: left;
+  }
+  .ref-table th, .ref-table td {
+    padding: 0.95rem 1.4rem;
+    font-weight: 400;
+    vertical-align: top;
+  }
+  .ref-table thead th {
+    padding-top: 0.8rem;
+    padding-bottom: 0.8rem;
+    font-size: 0.6875rem;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: var(--muted);
+    border-bottom: 1px solid rgba(212,175,55,0.2);
+  }
+  .ref-table tbody th { color: var(--white); }
+  .ref-table tbody th strong, .ref-table tbody th a { font-weight: 700; }
+  .ref-table tbody tr + tr > * { border-top: 1px solid rgba(255,255,255,0.06); }
+  .ref-table tbody tr:hover { background: rgba(212,175,55,0.03); }
+  .ref-table--3 th:first-child { width: 33%; }
+  .ref-table--3 th:last-child { width: 23%; }
+  .ref-table--2 th:first-child { width: 52%; }
+  .ref-after { margin-top: 1rem; }
+
+  @media (max-width: 700px) {
+    .ref-hero { padding: 6.5rem 1.25rem 0; }
+    .ref-body { padding: 0 1.25rem 4rem; }
+    .ref-section { padding-top: 3.25rem; }
+    .ref-title { display: block; padding-bottom: 0.6rem; border-bottom: 1px solid rgba(212,175,55,0.25); }
+    .ref-title::after { content: none; }
+    .ref-section .feature-card { padding: 1.4rem 1.25rem; }
+    .ref-jump { gap: 0 1.25rem; margin-top: 1.5rem; }
+    .ref-jump a { letter-spacing: 1.5px; }
+    .ref-card { padding: 1.25rem; }
+    .ref-tag { display: block; width: fit-content; margin: 0.4rem 0 0.6rem; }
+    .ref-facts > div { grid-template-columns: 1fr; }
+    .ref-tree > div { grid-template-columns: 8.6rem 1fr; gap: 0.75rem; }
+    .ref-note { padding: 1.15rem 1.25rem; }
+
+    .ref-table, .ref-table caption, .ref-table tbody, .ref-table tbody tr,
+    .ref-table tbody th, .ref-table tbody td { display: block; width: auto; }
+    .ref-table th:first-child { width: auto; }
+    .ref-table thead {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      overflow: hidden;
+      clip-path: inset(50%);
+      white-space: nowrap;
+    }
+    .ref-table tbody tr { padding: 1.05rem 1.25rem; }
+    .ref-table tbody tr + tr { border-top: 1px solid rgba(255,255,255,0.08); }
+    .ref-table tbody th, .ref-table tbody td { padding: 0; }
+    .ref-table tbody tr + tr > * { border-top: 0; }
+    .ref-table tbody td { margin-top: 0.3rem; }
+    .ref-table td[data-label] { margin-top: 0.55rem; color: var(--white); }
+    .ref-table td[data-label]::before {
+      content: attr(data-label);
+      margin-right: 0.75rem;
+      font-size: 0.6875rem;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      color: var(--gold);
+    }
+  }
+
   /* ── FOOTER ── */
   footer {
     padding: 3rem 2rem;

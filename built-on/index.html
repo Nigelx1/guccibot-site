@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<script>document.documentElement.classList.add('js');addEventListener('load',function(){if(!window.GucciBotReady)document.documentElement.classList.remove('js')})</script>
+<title>What GucciBot Is Built On</title>
+<meta name="description" content="The code, libraries, fonts, songs and sounds inside GucciBot 2.1: what each one does, and its license where it has one.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://guccibot.net/built-on/">
+<link rel="canonical" href="https://guccibot.net/built-on/">
+<meta property="og:title" content="What GucciBot Is Built On">
+<meta property="og:description" content="The code, libraries, fonts, songs and sounds inside GucciBot 2.1: what each one does, and its license where it has one.">
+<meta property="og:image" content="https://guccibot.net/static/images/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="The GucciBot logo, an ice cream cone with a diamond scoop and a ruby cube on top in a gold frame, next to the name GucciBot">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="What GucciBot Is Built On">
+<meta name="twitter:description" content="The code, libraries, fonts, songs and sounds inside GucciBot 2.1: what each one does, and its license where it has one.">
+<meta name="twitter:image" content="https://guccibot.net/static/images/og-image.png">
+<meta name="twitter:image:alt" content="The GucciBot logo, an ice cream cone with a diamond scoop and a ruby cube on top in a gold frame, next to the name GucciBot">
+<link rel="icon" href="/favicon.ico?v=20261102" sizes="any">
+<link rel="icon" href="/favicon-32.png?v=20261102" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png?v=20261102">
+<link rel="manifest" href="/site.webmanifest">
+<meta name="theme-color" content="#111110">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Space+Mono:ital,wght@0,400;0,700;1,400&family=Syne:wght@400;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/static/css/guccibot.css?v=20261222a">
+</head>
+<body>
+
+<!-- NAVIGATION (the same on every page; only the hrefs differ) -->
+<nav aria-label="Main">
+  <a class="nav-logo" href="/"><img class="nav-mark" src="/static/images/logo-96.png" alt="" width="30" height="30">GucciBot</a>
+  <ul class="nav-links" id="nav-links">
+    <li><a href="/#features">Format</a></li>
+    <li><a href="/#engine">Engine</a></li>
+    <li><a href="/#windows">Frame Windows</a></li>
+    <li><a href="/#pathfinder">Pathfinder</a></li>
+    <li><a href="/#themes">Themes</a></li>
+    <li><a href="/#trainer">Trainer</a></li>
+    <li class="nav-page"><a href="/changelog/">Changelog</a></li>
+    <li class="nav-page"><a href="/converter/">Converter</a></li>
+    <li class="nav-page"><a href="/contact/">Contact</a></li>
+  </ul>
+  <a class="nav-cta" href="/#download">Download</a>
+  <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-links"><span class="nav-toggle-icon" aria-hidden="true"></span><span class="nav-toggle-label">Menu</span></button>
+  <button class="nav-scrim" type="button" tabindex="-1" aria-hidden="true"></button>
+</nav>
+
+<!-- The facts on this page are THIRD_PARTY.md's, from the GucciBot repo. Change one
+     and change the other. The tables' roles are there because on a phone their rows
+     stack (guccibot.css, REFERENCE PAGES), which would stop them being tables to a
+     screen reader. -->
+<main>
+
+<div class="ref-hero reveal">
+  <div class="section-label">Built on &nbsp;&middot;&nbsp; Version 2.1</div>
+  <h1 class="section-title">What GucciBot Is Built On.</h1>
+  <p class="ref-lede">
+    The code, libraries, fonts, songs and sounds inside GucciBot, what each one does, and its license where it has one, as of version 2.1. The full license texts come with the mod, in <code>LICENSE</code> and <code>THIRD_PARTY_LICENSES.txt</code>. Exact versions are in <a href="https://github.com/Nigelx1/GucciBot/blob/master/CMakeLists.txt">CMakeLists.txt</a> and the <a href="https://github.com/Nigelx1/GucciBot/tree/master/.github/workflows">build workflows</a>.
+  </p>
+  <p class="ref-lede">The people behind GucciBot are in the <a href="/#credits">credits</a>.</p>
+  <div role="navigation" aria-label="On this page">
+    <ul class="ref-jump">
+      <li><a href="#bots">Bots</a></li>
+      <li><a href="#libraries">Libraries</a></li>
+      <li><a href="#shipped">Shipped with it</a></li>
+      <li><a href="#songs">Songs and sounds</a></li>
+      <li><a href="#learned">Learned from</a></li>
+      <li><a href="#toastyreplay">ToastyReplay</a></li>
+    </ul>
+  </div>
+</div>
+
+<div class="ref-body">
+
+  <section class="ref-section reveal" id="bots">
+    <h2 class="ref-title">The bots it&rsquo;s built from</h2>
+    <p>GucciBot is under the GPL-3.0 because Silicate is.</p>
+    <table class="ref-table ref-table--3" role="table" aria-label="The bots GucciBot is built from">
+      <thead role="rowgroup">
+        <tr role="row"><th role="columnheader" scope="col">What</th><th role="columnheader" scope="col">What it does here</th><th role="columnheader" scope="col">License</th></tr>
+      </thead>
+      <tbody role="rowgroup">
+        <tr role="row">
+          <th role="rowheader" scope="row"><a href="https://git.puppy.lgbt/silicate/silicate">Silicate</a>, by peony</th>
+          <td role="cell">The engine is a port of it: recording, playback, practice checkpoints, tick rate. Parts of the renderer, hitboxes, HUD and safe mode too.</td>
+          <td role="cell" data-label="License">GPL-3.0</td>
+        </tr>
+        <tr role="row">
+          <th role="rowheader" scope="row"><strong>anticroom&rsquo;s Silicate fork</strong></th>
+          <td role="cell">Calculate, sub-tick CBF recording, the render intro card.</td>
+          <td role="cell" data-label="License">GPL-3.0</td>
+        </tr>
+        <tr role="row">
+          <th role="rowheader" scope="row"><strong>Absense</strong>, by Absent</th>
+          <td role="cell">The Pathfinder&rsquo;s default engine, the look-ahead behind the path preview, the Frame Editor&rsquo;s rules for moving and adding clicks, Replace All, the respawn timer, and the autoclicker&rsquo;s black orb loop. Check Macro is rewritten from it, and Assistant Access follows its design and took some of its tools.</td>
+          <td role="cell" data-label="License">GPL-3.0</td>
+        </tr>
+        <tr role="row">
+          <th role="rowheader" scope="row"><a href="https://github.com/peonii/nat-converter">nat-converter</a>, by peony</th>
+          <td role="cell">How the macro converter reads most of the older bots&rsquo; files.</td>
+          <td role="cell" data-label="License">Used with her permission</td>
+        </tr>
+        <tr role="row">
+          <th role="rowheader" scope="row"><a href="https://github.com/hyper-5/frame-window-counter">Frame Window Counter</a>, by C0nscious</th>
+          <td role="cell">The code of the L* score. The formula and its default numbers are <a href="https://nandl.pages.dev/#formula">NaN GD&rsquo;s</a>.</td>
+          <td role="cell" data-label="License">MIT</td>
+        </tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section class="ref-section reveal" id="libraries">
+    <h2 class="ref-title">Libraries inside the mod</h2>
+    <table class="ref-table ref-table--3" role="table" aria-label="Libraries inside the mod">
+      <thead role="rowgroup">
+        <tr role="row"><th role="columnheader" scope="col">What</th><th role="columnheader" scope="col">What it does here</th><th role="columnheader" scope="col">License</th></tr>
+      </thead>
+      <tbody role="rowgroup">
+        <tr role="row">
+          <th role="rowheader" scope="row"><a href="https://github.com/geode-sdk/geode">Geode</a> and its <a href="https://github.com/geode-sdk/bindings">bindings</a>, <a href="https://github.com/geode-sdk/TulipHook">TulipHook</a>, <a href="https://github.com/geode-sdk/json">matjson</a> and <a href="https://github.com/geode-sdk/result">Result</a></th>
+          <td role="cell">The mod loader GucciBot runs on, and the kit it&rsquo;s made with. You install the loader itself separately.</td>
+          <td role="cell" data-label="License">Boost 1.0 (the bindings state none)</td>
+        </tr>
+        <tr role="row">
+          <th role="rowheader" scope="row"><a href="https://github.com/ocornut/imgui">Dear ImGui</a>, with <a href="https://github.com/nothings/stb">stb</a> and the ProggyClean font inside it</th>
+          <td role="cell">Draws the menu.</td>
+          <td role="cell" data-label="License">MIT</td>
+        </tr>
+        <tr role="row">
+          <th role="rowheader" scope="row"><a href="https://github.com/matcool/gd-imgui-cocos">gd-imgui-cocos</a></th>
+          <td role="cell">Connects the menu to Geometry Dash.</td>
+          <td role="cell" data-label="License">MIT</td>
+        </tr>
+        <tr role="row">
+          <th role="rowheader" scope="row"><a href="https://github.com/cursey/safetyhook">SafetyHook</a></th>
+          <td role="cell">Puts the engine&rsquo;s hooks inside the game&rsquo;s code (Windows).</td>
+          <td role="cell" data-label="License">Boost 1.0</td>
+        </tr>
+        <tr role="row">
+          <th role="rowheader" scope="row"><a href="https://github.com/zyantific/zydis">Zydis</a> and <a href="https://github.com/zyantific/zycore-c">Zycore</a></th>
+          <td role="cell">Read machine code for SafetyHook (Windows).</td>
+          <td role="cell" data-label="License">MIT</td>
+        </tr>
+        <tr role="row">
+          <th role="rowheader" scope="row"><a href="https://zlib.net">zlib</a></th>
+          <td role="cell">Packs and unpacks pictures, macros and .zip files.</td>
+          <td role="cell" data-label="License">zlib</td>
+        </tr>
+        <tr role="row">
+          <th role="rowheader" scope="row"><a href="https://github.com/fmtlib/fmt">fmt</a></th>
+          <td role="cell">Builds text.</td>
+          <td role="cell" data-label="License">MIT</td>
+        </tr>
+        <tr role="row">
+          <th role="rowheader" scope="row"><a href="https://github.com/dankmeme01/arc">arc</a> and <a href="https://github.com/dankmeme01/asp2">asp</a></th>
+          <td role="cell">Background work, like the update check.</td>
+          <td role="cell" data-label="License">MIT</td>
+        </tr>
+        <tr role="row">
+          <th role="rowheader" scope="row"><a href="https://github.com/geode-sdk/nontype_functional">nontype_functional</a></th>
+          <td role="cell">A small helper for callbacks.</td>
+          <td role="cell" data-label="License">BSD-2-Clause</td>
+        </tr>
+        <tr role="row">
+          <th role="rowheader" scope="row"><strong>GNU C++ Library headers</strong></th>
+          <td role="cell">Reading the game&rsquo;s lists and text (Android).</td>
+          <td role="cell" data-label="License">GPL-3.0 with the GCC Runtime Library Exception</td>
+        </tr>
+        <tr role="row">
+          <th role="rowheader" scope="row"><strong>LLVM&rsquo;s libunwind</strong></th>
+          <td role="cell">Handles errors (Android).</td>
+          <td role="cell" data-label="License">Apache-2.0 with LLVM Exceptions</td>
+        </tr>
+      </tbody>
+    </table>
+    <p class="ref-after">The game brings its own engine and libraries (cocos2d-x, FMOD and others). GucciBot uses the ones in your copy of the game and doesn&rsquo;t ship them. Tools that only build the mod aren&rsquo;t listed here.</p>
+  </section>
+
+  <section class="ref-section reveal" id="shipped">
+    <h2 class="ref-title">Shipped next to it</h2>
+    <table class="ref-table ref-table--3" role="table" aria-label="Shipped next to the mod">
+      <thead role="rowgroup">
+        <tr role="row"><th role="columnheader" scope="col">What</th><th role="columnheader" scope="col">What it does here</th><th role="columnheader" scope="col">License</th></tr>
+      </thead>
+      <tbody role="rowgroup">
+        <tr role="row">
+          <th role="rowheader" scope="row"><a href="https://ffmpeg.org">FFmpeg</a> 8.0.1, with x264 and other encoders built in</th>
+          <td role="cell">Makes your videos (Windows and Mac). The files come from <a href="https://github.com/Nigelx1/guccibot-build-files">guccibot-build-files</a>.</td>
+          <td role="cell" data-label="License">GPL-3.0 or later</td>
+        </tr>
+        <tr role="row">
+          <th role="rowheader" scope="row"><a href="https://github.com/googlefonts/roboto-2">Roboto</a></th>
+          <td role="cell">The menu&rsquo;s font.</td>
+          <td role="cell" data-label="License">Apache-2.0</td>
+        </tr>
+      </tbody>
+    </table>
+    <p class="ref-after">The small network behind the Pathfinder&rsquo;s AI engine is GucciBot&rsquo;s own. It was trained on macros of human play, and then on its own runs.</p>
+  </section>
+
+  <section class="ref-section reveal" id="songs">
+    <h2 class="ref-title">Songs, sounds and video</h2>
+    <p>These belong to the people who made them. GucciBot is free and never charges for them.</p>
+
+    <h3 class="ref-name ref-sub">BIG BRRRR</h3>
+    <table class="ref-table ref-table--2" role="table" aria-label="BIG BRRRR's songs">
+      <thead role="rowgroup">
+        <tr role="row"><th role="columnheader" scope="col">Song</th><th role="columnheader" scope="col">The theme it plays with</th></tr>
+      </thead>
+      <tbody role="rowgroup">
+        <tr role="row"><th role="rowheader" scope="row">Waka Flocka Flame, <strong>&ldquo;Grove St. Party&rdquo;</strong></th><td role="cell">GucciBot&rsquo;s own (and every theme without a song of its own)</td></tr>
+        <tr role="row"><th role="rowheader" scope="row">Gucci Mane, <strong>&ldquo;St. Brick Intro&rdquo;</strong></th><td role="cell">BrrrBot</td></tr>
+        <tr role="row"><th role="rowheader" scope="row">Gucci Mane, <strong>&ldquo;Lemonade&rdquo;</strong></th><td role="cell">LemonadeBot</td></tr>
+        <tr role="row"><th role="rowheader" scope="row">Speaker Knockerz, <strong>&ldquo;Freak Hoe&rdquo;</strong></th><td role="cell">KnockerzBot</td></tr>
+        <tr role="row"><th role="rowheader" scope="row">Tech N9ne, <strong>&ldquo;Red Kingdom&rdquo;</strong></th><td role="cell">Red Kingdom</td></tr>
+        <tr role="row"><th role="rowheader" scope="row">Wiz Khalifa, <strong>&ldquo;We Dem Boyz&rdquo;</strong></th><td role="cell">RomoBot</td></tr>
+        <tr role="row"><th role="rowheader" scope="row">Sexyy Red and Tay Keith, <strong>&ldquo;Pound Town&rdquo;</strong></th><td role="cell">SexyyBot</td></tr>
+        <tr role="row"><th role="rowheader" scope="row">Toosii, <strong>&ldquo;Favorite Song&rdquo;</strong></th><td role="cell">The ToosiiBot themes</td></tr>
+        <tr role="row"><th role="rowheader" scope="row">Nino Breeze, <strong>&ldquo;Type a N-&rdquo;</strong></th><td role="cell">MaybachBot</td></tr>
+        <tr role="row"><th role="rowheader" scope="row">Tee Grizzley, <strong>&ldquo;First Day Out&rdquo;</strong></th><td role="cell">GrizzleyBot</td></tr>
+        <tr role="row"><th role="rowheader" scope="row">Saweetie, <strong>&ldquo;My Type&rdquo;</strong></th><td role="cell">SaweetieBot</td></tr>
+        <tr role="row"><th role="rowheader" scope="row">Blac Youngsta, <strong>&ldquo;Booty&rdquo;</strong></th><td role="cell">YoungstaBot</td></tr>
+      </tbody>
+    </table>
+
+    <h3 class="ref-name ref-sub">The trainers, the menu and click sounds</h3>
+    <table class="ref-table ref-table--2" role="table" aria-label="Songs, sounds and video in the trainers, the menu and click sounds">
+      <thead role="rowgroup">
+        <tr role="row"><th role="columnheader" scope="col">What</th><th role="columnheader" scope="col">Where it plays</th></tr>
+      </thead>
+      <tbody role="rowgroup">
+        <tr role="row"><th role="rowheader" scope="row">jeffusan, <a href="https://www.newgrounds.com/audio/listen/363217">&ldquo;Tokyo Nights&rdquo;</a></th><td role="cell">The Jupiter My Favourite Trainer: it&rsquo;s the level&rsquo;s own song</td></tr>
+        <tr role="row"><th role="rowheader" scope="row">Nigel&rsquo;s <a href="https://www.youtube.com/watch?v=wxyYAuMYq5o">Jupiter My Favourite showcase</a></th><td role="cell">Video Mode in the Jupiter My Favourite Trainer</td></tr>
+        <tr role="row"><th role="rowheader" scope="row"><strong>Juice&rsquo;s GucciBot song</strong></th><td role="cell">Juice&rsquo;s name on the Credits page</td></tr>
+        <tr role="row"><th role="rowheader" scope="row"><strong>The Clickbot click pack</strong>, by Nigel</th><td role="cell">Click sounds, and the Survival Indicator&rsquo;s click cue</td></tr>
+      </tbody>
+    </table>
+
+    <h3 class="ref-name ref-sub">Calculate&rsquo;s frame windows</h3>
+    <table class="ref-table ref-table--2" role="table" aria-label="Sounds of Calculate's frame windows">
+      <thead role="rowgroup">
+        <tr role="row"><th role="columnheader" scope="col">What</th><th role="columnheader" scope="col">Where it plays</th></tr>
+      </thead>
+      <tbody role="rowgroup">
+        <tr role="row"><th role="rowheader" scope="row"><strong>Gucci Mane saying &ldquo;Brrr&rdquo;</strong>, from a clip by @Overkill_MSA</th><td role="cell">The Default Look&rsquo;s Brrr</td></tr>
+        <tr role="row"><th role="rowheader" scope="row"><strong>The default bells</strong>, from Vision&rsquo;s Silent Clubstep video (windows of 0 and 1 frames) and Vexorc&rsquo;s &ldquo;Bell Ding Sound EFFECT&rdquo; (2 and up)</th><td role="cell">The frame windows, until you pick other sounds</td></tr>
+        <tr role="row"><th role="rowheader" scope="row"><strong>NaN GD&rsquo;s bells</strong></th><td role="cell"><strong>All Bells</strong>, and the Default Look with bells on</td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section class="ref-section reveal" id="learned">
+    <h2 class="ref-title">Learned from, with no code taken</h2>
+    <ul class="ref-list">
+      <li><span>The rest of the macro converter is GucciBot&rsquo;s own. The <code>.tcm</code> part follows <a href="https://github.com/tcbot-gd/tcm-rs">tcm-rs</a> by tcbot.pro (MIT), the <code>.gdr</code> part follows <a href="https://github.com/maxnut/GDReplayFormat">GDReplayFormat</a> by maxnut, and the newer <code>.slc</code> ones follow Silicate&rsquo;s own format.</span></li>
+      <li><span>Several of Calculate&rsquo;s options were written from the public changelogs of Antic&rsquo;s Counter, by anticroom.</span></li>
+      <li><span>Click Indicators follow the options of <a href="https://github.com/Bogdaner09/mod">Bogdaner09&rsquo;s mod</a>.</span></li>
+    </ul>
+  </section>
+
+  <section class="ref-section reveal" id="toastyreplay">
+    <h2 class="ref-title">ToastyReplay</h2>
+    <p>GucciBot started out as a fork of <a href="https://github.com/ToastexGD/ToastyReplay">ToastyReplay</a> by ToastexGD, and ToastyReplay&rsquo;s source code was used in GucciBot up to and including 2.0.0-beta.2. That code was removed on 2026-10-02 (commit <code>385a5f7</code>); versions after 2.0.0-beta.2 contain none of it.</p>
+    <p class="ref-note"><strong>Something missing?</strong> If your work is in here and this page gets it wrong, please <a href="https://github.com/Nigelx1/GucciBot/issues">open an issue</a>. What GucciBot connects to, writes and reads is on <a href="/on-your-pc/">its own page</a>.</p>
+  </section>
+
+</div>
+</main>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-logo">GucciBot</div>
+  <div class="footer-tagline">Frame perfect &nbsp;·&nbsp; GBR6 &nbsp;·&nbsp; All four disciplines &nbsp;·&nbsp; Brrr.</div>
+  <ul class="footer-links">
+    <li><a class="footer-discord" href="https://discord.gg/m95NUPdbpJ">Discord</a></li>
+    <li><a href="https://github.com/Nigelx1/GucciBot">GitHub</a></li>
+    <li><a href="/contact/">Contact</a></li>
+    <li><a href="/on-your-pc/">On your PC</a></li>
+    <li><a href="/built-on/">Built on</a></li>
+  </ul>
+  <div class="footer-bottom">
+    <div class="footer-id">nigelx1.guccibot &nbsp;·&nbsp; GPL-3.0</div>
+    <div class="fine footer-credit">
+      Photo of Gucci Mane by <a href="https://www.flickr.com/photos/138580568@N02/36326108570/">Evan Guest</a>, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a>, via <a href="https://commons.wikimedia.org/wiki/File:Gucci_Mane_at_515_Alive_(cropped_portrait).jpg">Wikimedia Commons</a>
+    </div>
+  </div>
+</footer>
+
+<script src="/static/js/site-config.js?v=20261123b"></script>
+<script src="/static/js/guccibot.js?v=20261123j"></script>
+</body>
+</html>
