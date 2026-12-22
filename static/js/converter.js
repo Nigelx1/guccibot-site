@@ -969,8 +969,7 @@
    * These are the ones that needed a real spec rather than a sample, and now
    * have one:
    *
-   *   GDR2   -- maxnut's GDReplayFormat, the library GucciBot itself links
-   *             (CMakeLists.txt, libGDR). Layout read straight out of
+   *   GDR2   -- maxnut's GDReplayFormat. Layout read straight out of its
    *             gdr.hpp / binarystream.hpp, so this one isn't guesswork.
    *   GDR    -- the older v1 of the same, which is MessagePack rather than a
    *             hand-rolled stream. Small msgpack codec below; it only needs
@@ -1160,7 +1159,7 @@
   var MODERN = {
     gdr2: {
       name: 'GDR2 (binary)', ext: '.gdr2', group: 'Current', confidence: 'src',
-      note: 'Layout read from maxnut\'s GDReplayFormat, the library GucciBot links.',
+      note: 'Layout read from maxnut\'s GDReplayFormat.',
       detect: function (n, t, buf) {
         return !!(buf && buf.length > 8 && buf[0] === 0x47 && buf[1] === 0x44 && buf[2] === 0x52);
       },
