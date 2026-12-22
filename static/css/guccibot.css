@@ -1447,6 +1447,7 @@
     color: #b5b5b5;
     line-height: 1.8;
   }
+  .dl-help + .dl-help { margin-top: 0.4rem; }
 
   .dl-facts {
     display: grid;

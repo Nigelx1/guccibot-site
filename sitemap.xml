@@ -2,11 +2,11 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://guccibot.net/</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://guccibot.net/changelog/</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://guccibot.net/converter/</loc>
@@ -15,5 +15,13 @@
   <url>
     <loc>https://guccibot.net/contact/</loc>
     <lastmod>2026-11-01</lastmod>
+  </url>
+  <url>
+    <loc>https://guccibot.net/on-your-pc/</loc>
+    <lastmod>2026-12-22</lastmod>
+  </url>
+  <url>
+    <loc>https://guccibot.net/built-on/</loc>
+    <lastmod>2026-12-22</lastmod>
   </url>
 </urlset>
