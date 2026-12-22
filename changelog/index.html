@@ -126,9 +126,15 @@
         <br><br>
         <strong>Import what someone shared.</strong> A theme: <strong>Import from file</strong> and <strong>Paste</strong> open it in the theme editor, so you see it on the menu before you save it, and <strong>Copy</strong> puts one of your own on the clipboard. A click pack: <strong>Import a .zip</strong> finds the pack inside, whatever the folders are called, and never replaces a pack you have. Both have only been tried on Windows so far, and <strong>Paste</strong> and <strong>Copy</strong> not at all yet.
         <br><br>
+        <strong>Compact Mode has tabs.</strong> Macro, Calculate, Render and Practice. Change them with the arrows at the top of the small window, or with <strong>Shift+Right</strong> and <strong>Shift+Left</strong>, which you can rebind. Nobody has tried it on a phone yet.
+        <br><br>
         <strong>Merge can keep B&rsquo;s frame numbers.</strong> Pick a frame, and the first macro plays up to it and the second from it on, every click on the frame it already has. Two attempts at one level join without trimming either.
         <br><br>
         <strong>Calculate never changes your macro.</strong> Where a macro was already broken, the Joint setup sweep could move a click to the nearest frame that survives and leave it there without saying so. In 2.0.2 that could happen in platformer levels. Now Calculate only measures. When your macro dies during a run, it says which clicks can be wrong and what to try, and in a macro recorded with CBF, a test always moves presses that share a tick together.
+        <br><br>
+        <strong>Pausing works like it does without mods.</strong> Let go of the button while the game is paused, and your icon lets go too. Before, it kept holding after you resumed, and a recording got a second press. Pausing in the middle of a macro&rsquo;s hold doesn&rsquo;t break the playback anymore either. Tested on Windows with GD 2.2081 only.
+        <br><br>
+        <strong>Saws and particles keep their own speed.</strong> With Frame extrapolation and Lock delta on, they could race or crawl, worse at a high tick rate. Now they run at the level&rsquo;s speed, in a render too. With Lock delta off, slow motion slows the whole level down and not just the player. Tested on Windows with GD 2.2081 only.
         <br><br>
         <strong>Fixes.</strong> Renders no longer lose the level&rsquo;s background for a moment, with a white block in the top right quarter. Another mod&rsquo;s sound can&rsquo;t close the game during a render anymore: GucciBot records the game&rsquo;s own sound only. Clicking before a level starts no longer crashes the game with Click Between Frames installed, Lock delta on and the bot off. Opening the JMF Trainer page no longer moves the page list, so your next click lands where you aimed it. The menu&rsquo;s drawing library doesn&rsquo;t show its &ldquo;Programmer error&rdquo; box to players anymore.
         <br><br>
