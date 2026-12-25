@@ -154,7 +154,7 @@
         <br><br>
         <strong>Calculate never changes your macro.</strong> Where a macro was already broken, the Joint setup sweep could move a click to the nearest frame that survives and leave it there without saying so. In 2.0.2 that could happen in platformer levels. Now Calculate only measures. When your macro dies during a run, it says which clicks can be wrong and what to try, and in a macro recorded with CBF, a test always moves presses that share a tick together.
         <br><br>
-        <strong>Closing the game no longer loses the video.</strong> A video was lost when the game was closed during a render, or right after Stop. Now the game finishes the file first, so you can play it, and your music and effects volumes stay as you set them. It never waits longer than a minute, so a slow encoder can lose its last frames. Tested on Windows with GD 2.2081, with x264 and SVT-AV1. The newest time limits, and the fix for x265 on a busy PC, were only tested outside the game.
+        <strong>Closing the game no longer loses the video.</strong> A video was lost when the game was closed during a render, or right after Stop. Now the game finishes the file first, so you can play it, and your music and effects volumes stay as you set them. It never waits longer than a minute, so a slow encoder can lose its last frames. Tested on Windows with GD 2.2081, with x264 and SVT-AV1. What happens when an encoder hangs for good was only tested outside the game.
         <br><br>
         <strong>Pausing works like it does without mods.</strong> Let go of the button while the game is paused, and your icon lets go too. Before, it kept holding after you resumed, and a recording got a second press. Pausing in the middle of a macro&rsquo;s hold doesn&rsquo;t break the playback anymore either. Setting Play while you hold a button doesn&rsquo;t leave the icon held either. Tested on Windows with GD 2.2081 only.
         <br><br>
@@ -162,7 +162,7 @@
         <br><br>
         <strong>Saws and particles keep their own speed.</strong> With Frame extrapolation and Lock delta on, they could race or crawl, worse at a high tick rate. Now they run at the level&rsquo;s speed, in a render too. With Lock delta off, slow motion slows the whole level down and not just the player, and in the editor&rsquo;s playtest it runs at its real speed. Tested on Windows with GD 2.2081 only.
         <br><br>
-        <strong>Step back is exact.</strong> On GD 2.2091, and on Mac and phones, a trigger with a delay fired a tick early after a step back. With <strong>Lock delta</strong> off, the player came back in an older spot than the level. Tested on Windows with both GD versions. The Mac and phone part isn&rsquo;t confirmed yet: its last fix hasn&rsquo;t run in a game.
+        <strong>Step back is exact.</strong> On GD 2.2091, and on Mac and phones, a trigger with a delay fired a tick early after a step back. With <strong>Lock delta</strong> off, the player came back in an older spot than the level. Tested on Windows with both GD versions. The part for Mac and phones was only tried on a PC.
         <br><br>
         <strong>Practice checkpoints on iPhone.</strong> GD&rsquo;s automatic checkpoints in the ship, UFO, wave and swing, and a platformer checkpoint you touched before practice mode went on, come back exactly where they were made. Never tried on an iPhone.
         <br><br>
