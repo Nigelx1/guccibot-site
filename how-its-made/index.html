@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<script>document.documentElement.classList.add('js');addEventListener('load',function(){if(!window.GucciBotReady)document.documentElement.classList.remove('js')})</script>
+<title>How GucciBot Is Made</title>
+<meta name="description" content="Who makes GucciBot, what the AI does, how every version gets checked, and how to report a bug.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://guccibot.net/how-its-made/">
+<link rel="canonical" href="https://guccibot.net/how-its-made/">
+<meta property="og:title" content="How GucciBot Is Made">
+<meta property="og:description" content="Who makes GucciBot, what the AI does, how every version gets checked, and how to report a bug.">
+<meta property="og:image" content="https://guccibot.net/static/images/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="The GucciBot logo, an ice cream cone with a diamond scoop and a ruby cube on top in a gold frame, next to the name GucciBot">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="How GucciBot Is Made">
+<meta name="twitter:description" content="Who makes GucciBot, what the AI does, how every version gets checked, and how to report a bug.">
+<meta name="twitter:image" content="https://guccibot.net/static/images/og-image.png">
+<meta name="twitter:image:alt" content="The GucciBot logo, an ice cream cone with a diamond scoop and a ruby cube on top in a gold frame, next to the name GucciBot">
+<link rel="icon" href="/favicon.ico?v=20261102" sizes="any">
+<link rel="icon" href="/favicon-32.png?v=20261102" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png?v=20261102">
+<link rel="manifest" href="/site.webmanifest">
+<meta name="theme-color" content="#111110">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Space+Mono:ital,wght@0,400;0,700;1,400&family=Syne:wght@400;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/static/css/guccibot.css?v=20261222a">
+</head>
+<body>
+
+<!-- NAVIGATION (the same on every page; only the hrefs differ) -->
+<nav aria-label="Main">
+  <a class="nav-logo" href="/"><img class="nav-mark" src="/static/images/logo-96.png" alt="" width="30" height="30">GucciBot</a>
+  <ul class="nav-links" id="nav-links">
+    <li><a href="/#features">Format</a></li>
+    <li><a href="/#engine">Engine</a></li>
+    <li><a href="/#windows">Frame Windows</a></li>
+    <li><a href="/#pathfinder">Pathfinder</a></li>
+    <li><a href="/#themes">Themes</a></li>
+    <li><a href="/#trainer">Trainer</a></li>
+    <li class="nav-page"><a href="/changelog/">Changelog</a></li>
+    <li class="nav-page"><a href="/converter/">Converter</a></li>
+    <li class="nav-page"><a href="/contact/">Contact</a></li>
+  </ul>
+  <a class="nav-cta" href="/#download">Download</a>
+  <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-links"><span class="nav-toggle-icon" aria-hidden="true"></span><span class="nav-toggle-label">Menu</span></button>
+  <button class="nav-scrim" type="button" tabindex="-1" aria-hidden="true"></button>
+</nav>
+
+<main>
+
+<div class="ref-hero reveal">
+  <div class="section-label">How it&rsquo;s made</div>
+  <h1 class="section-title">How GucciBot Is Made.</h1>
+  <p class="ref-lede">
+    Nigel (Nigelx1) owns GucciBot. He decides what goes in, designs it and tests it in the game. He doesn&rsquo;t write the code. Claude, an AI made by Anthropic, writes it, and wrote this page too. Some big parts are built on other people&rsquo;s code, listed in the <a href="/#credits">credits</a> and <a href="https://github.com/Nigelx1/GucciBot/blob/master/THIRD_PARTY.md">THIRD_PARTY.md</a>.
+  </p>
+  <div role="navigation" aria-label="On this page">
+    <ul class="ref-jump">
+      <li><a href="#checked">How it gets checked</a></li>
+      <li><a href="#less">Tested less</a></li>
+      <li><a href="#bug">Found a bug?</a></li>
+    </ul>
+  </div>
+</div>
+
+<div class="ref-body">
+
+  <section class="ref-section reveal" id="checked">
+    <h2 class="ref-title">How it gets checked</h2>
+    <ul class="ref-list">
+      <li><span><strong>GitHub builds it.</strong> After every code change, it makes both files of a release: one for GD 2.2081 (Windows, Mac, iPhone, iPad and Android) and one for GD 2.2091 (Windows, Mac and Android).</span></li>
+      <li><span><strong>29 small test programs</strong> check parts that work without the game, like converting and merging macros.</span></li>
+      <li><span><strong>Test games.</strong> Claude runs its own copies of Geometry Dash with safe mode on. It records a macro, plays it back and compares the two, tick by tick.</span></li>
+      <li><span><strong>A second Claude</strong> checks risky changes, to find what the first got wrong.</span></li>
+      <li><span><strong>A signed record.</strong> Starting with 2.1, GitHub signs a record of every file it builds, so you can <a href="/on-your-pc/#check">check yours is real</a>.</span></li>
+      <li><span><strong>Players test too.</strong> A small team tries it on Windows, Android and iPhone. They&rsquo;re in the credits.</span></li>
+      <li><span><strong>A release waits for Nigel.</strong> He tries the GD 2.2091 file in his own game. Claude tries the GD 2.2081 file in a test game. Both on Windows.</span></li>
+    </ul>
+    <p class="ref-note">Bugs still get through. The <a href="https://github.com/Nigelx1/GucciBot/blob/master/docs/CHANGELOG_2_0.md">changelog</a> says what was tested and what wasn&rsquo;t.</p>
+  </section>
+
+  <section class="ref-section reveal" id="less">
+    <h2 class="ref-title">What gets tested less</h2>
+    <p>Mac, iPhone, iPad and Android get much less testing than Windows. Nobody has tried an Intel Mac yet, or rendering on any Mac. If you play on one of these, your report helps a lot.</p>
+  </section>
+
+  <section class="ref-section reveal" id="bug">
+    <h2 class="ref-title">Found a bug?</h2>
+    <ol class="dl-steps">
+      <li><span><a href="https://github.com/Nigelx1/GucciBot/issues/new/choose">Open an issue</a>.</span></li>
+      <li><span>Say what you did, what happened and in which level.</span></li>
+      <li><span>Add your GucciBot version, your device and your other mods.</span></li>
+      <li><span>Attach the newest file from <code>geode/logs</code>, and from <code>geode/crashlogs</code> if the game crashed. They can show your Windows user name, so look before you post.</span></li>
+    </ol>
+    <p class="ref-note">Just a question? Ask on <a href="https://discord.gg/m95NUPdbpJ">Discord</a>.</p>
+  </section>
+
+</div>
+</main>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-logo">GucciBot</div>
+  <div class="footer-tagline">Frame perfect &nbsp;·&nbsp; GBR6 &nbsp;·&nbsp; All four disciplines &nbsp;·&nbsp; Brrr.</div>
+  <ul class="footer-links">
+    <li><a class="footer-discord" href="https://discord.gg/m95NUPdbpJ">Discord</a></li>
+    <li><a href="https://github.com/Nigelx1/GucciBot">GitHub</a></li>
+    <li><a href="/contact/">Contact</a></li>
+    <li><a href="/on-your-pc/">On your PC</a></li>
+    <li><a href="/built-on/">Built on</a></li>
+    <li><a href="/how-its-made/">How it&rsquo;s made</a></li>
+  </ul>
+  <div class="footer-bottom">
+    <div class="footer-id">nigelx1.guccibot &nbsp;·&nbsp; GPL-3.0</div>
+    <div class="fine footer-credit">
+      Photo of Gucci Mane by <a href="https://www.flickr.com/photos/138580568@N02/36326108570/">Evan Guest</a>, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a>, via <a href="https://commons.wikimedia.org/wiki/File:Gucci_Mane_at_515_Alive_(cropped_portrait).jpg">Wikimedia Commons</a>
+    </div>
+  </div>
+</footer>
+
+<script src="/static/js/site-config.js?v=20261123b"></script>
+<script src="/static/js/guccibot.js?v=20261123j"></script>
+</body>
+</html>
