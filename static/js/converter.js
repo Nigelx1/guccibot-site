@@ -52,6 +52,22 @@
    *                         delta marker and emits nothing.
    */
   var GBR6_MAGIC = [0x47, 0x42, 0x52, 0x36]; // "GBR6"
+  // Gives each sub-tick offset to its input. A tick can hold the same input
+  // twice (two very fast clicks), so it goes backwards through both lists,
+  // each player's on its own: the one before belongs to an earlier input.
+  function placeSubticks(subs, inputs) {
+    subs.sort(function (a, b) { return a.frame - b.frame; });
+    var before = [inputs.length, inputs.length];
+    for (var s = subs.length - 1; s >= 0; s--) {
+      var one = subs[s], who = one.player2 ? 1 : 0, i = before[who];
+      while (i > 0 && !(inputs[i - 1].frame === one.frame && inputs[i - 1].button === one.button &&
+                        inputs[i - 1].down === one.down && !!inputs[i - 1].player2 === one.player2)) i--;
+      if (i === 0) continue;
+      if (one.offset > 0 && one.offset < 1) inputs[i - 1].offset = one.offset;
+      before[who] = i - 1;
+    }
+  }
+
   var GBR6_TWO_PLAYER = 1, GBR6_HAS_LEVELNAME = 16, GBR6_HAS_DEATHS = 32, GBR6_HAS_SUBTICK = 64,
       GBR6_HAS_TPS = 128;
 
@@ -258,18 +274,16 @@
           if (flags & GBR6_HAS_LEVELNAME) pos += 2 + dv.getUint16(pos, true);
           pos += 4 + dv.getUint32(pos, true) * 5;   // deaths (an empty block if the flag is off)
           if (hasSub) {
-            // Sub-tick offsets, keyed by the input itself.
+            // Sub-tick offsets, in the order of the inputs they belong to.
             var sc = dv.getUint32(pos, true); pos += 4;
-            var offsets = {};
+            var subs = [];
             for (var s = 0; s < sc && pos + 14 <= buf.length; s++) {
-              var sf = dv.getUint32(pos, true), sb = buf[pos + 4], bits = buf[pos + 5];
-              offsets[sf + '|' + sb + '|' + (bits & 1) + '|' + ((bits >> 1) & 1)] = dv.getFloat64(pos + 6, true);
+              var bits = buf[pos + 5];
+              subs.push({ frame: dv.getUint32(pos, true), button: buf[pos + 4], down: !!(bits & 1), player2: !!(bits & 2),
+                          offset: dv.getFloat64(pos + 6, true) });
               pos += 14;
             }
-            inputs.forEach(function (i) {
-              var o = offsets[i.frame + '|' + i.button + '|' + (i.down ? 1 : 0) + '|' + (i.player2 ? 1 : 0)];
-              if (o > 0 && o < 1) i.offset = o;
-            });
+            placeSubticks(subs, inputs);
           } else {
             pos += 4;   // the empty sub-tick block
           }
